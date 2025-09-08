@@ -1,0 +1,231 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - navigation:
+    - link "Syftet Logo":
+      - /url: /
+      - img "Syftet Logo"
+    - list:
+      - listitem:
+        - button "Services▼"
+      - listitem:
+        - button "Clients▼"
+      - listitem:
+        - link "Portfolio":
+          - /url: /portfolios
+      - listitem:
+        - link "How We Work":
+          - /url: /how-we-work
+      - listitem:
+        - link "Events":
+          - /url: /events
+      - listitem:
+        - link "Careers":
+          - /url: /career
+      - listitem:
+        - button "About Us▼"
+    - link "Contact Us":
+      - /url: /contact-us
+- text: Build smarter, faster, and better with our expert software teams.
+- paragraph: Whether it's web, mobile, or enterprise solutions—our engineers bring innovation, precision, and passion to every project. 🔹 Custom Software | 🔹 Scalable Architecture | 🔹 Proven Results
+- paragraph: Let’s turn your idea into impact.
+- button "Book a Free Consultation"
+- link "Contact Us":
+  - /url: /contact-us
+- img
+- link "daily islam":
+  - /url: https://bit.ly/40Pnf51
+  - img "daily islam"
+- link "Islami Bank":
+  - /url: https://www.islamibankbd.com
+  - img "Islami Bank"
+- link "Bangladesh Navy":
+  - /url: http://bnveteran.navy.mil.bd/
+  - img "Bangladesh Navy"
+- link "inwe-whit-logo":
+  - /url: https://inweapp.com/
+  - img "inwe-whit-logo"
+- link "Mpdhumoti Bank":
+  - /url: https://www.modhumotibankplc.com/
+  - img "Mpdhumoti Bank"
+- text: Clients say working with us is like having a compass.
+- paragraph: Get access to 1,000+ certified cloud-native experts guiding best practice, pre-empting pitfalls, providing essential technical support and steering teams through cultural change.
+- link "MORE ABOUT US →":
+  - /url: /clients
+- heading "Why Trust Syftet to Lead the Way?" [level=2]
+- img "Syftet Team"
+- heading "Innovating Through Software Excellence" [level=3]
+- paragraph: Syftet is a trusted name in software development, known for delivering high-quality, scalable, and reliable digital solutions tailored to your business needs. With years of hands-on experience across industries, we specialize in building custom software, mobile applications, web platforms, and complete business automation systems. Our strength lies in our client-focused approach, technical expertise, and commitment to innovation. Whether it’s streamlining operations, enhancing user experience, or integrating advanced technologies like AI and IoT — Syftet is dedicated to keeping your business ahead in the digital race.
+- img "Syftet Team"
+- heading "Our Promise to You" [level=3]
+- paragraph: Agile and scalable development processes that adapt to your needs Proven track record of successful project delivery across diverse industries Comprehensive end-to-end solutions covering design, development, deployment, and support Transparent project management with continuous communication and flexible workflows Commitment to quality, security, and delivering an excellent user experience Long-term partnership mindset with ongoing maintenance and strategic support At Syftet, we don’t just build software — we build the future of your business. Let’s create smarter solutions together.
+- heading "0+" [level=3]
+- paragraph: professionals on board
+- heading "0+ years" [level=3]
+- paragraph: years of market experience
+- heading "0+" [level=3]
+- paragraph: successful projects
+- paragraph: Discover our values and meet our executive team.
+- link "About Us":
+  - /url: /company-profile
+- heading "Explore Our Services" [level=2]
+- paragraph: SYFTET incorporates the full cycle of offshore software development services. We focus on providing managed dedicated teams and developing sophisticated enterprise applications.
+- link "Web Development":
+  - /url: /web-development-company
+- text: 
+- heading "Web Development" [level=3]
+- paragraph: With 10+ years experience and 150+ completed projects, our experts deliver high-quality, SEO-friendly websites tailored to your requirements. We're committed to meeting your criteria within your deadline.
+- link "Custom Software Development":
+  - /url: /custom-software-development-company
+- text: 
+- heading "Custom Software" [level=3]
+- paragraph: We develop custom software tailored to your unique needs. Our expert engineers ensure quality solutions, adapting existing products or building from scratch to meet your business goals with precision and reliability.
+- link "Desktop Applications":
+  - /url: /desktop-application-development-company
+- text: 
+- heading "Desktop Applications" [level=3]
+- paragraph: Powerful desktop solutions for businesses requiring robust, secure, and offline-capable software. Our applications integrate seamlessly with your existing systems and workflows.
+- link "UX/UI Design":
+  - /url: /ui-ux-design
+- text: 
+- heading "UX/UI Design" [level=3]
+- paragraph: Our design team creates intuitive, user-centered interfaces that enhance user engagement and satisfaction. We combine aesthetics with functionality for exceptional digital experiences.
+- link "Mobile Apps":
+  - /url: /mobile-app-development-company
+- text: 
+- heading "Mobile Apps" [level=3]
+- paragraph: We develop high-performance mobile applications for iOS and Android platforms. Our apps are designed to engage users and solve real business challenges with innovative solutions.
+- link "Maintenance & Support":
+  - /url: /website-maintenance-services-company
+- text: 
+- heading "Maintenance & Support" [level=3]
+- paragraph: 24/7 technical support and maintenance services to keep your software running smoothly. Our team quickly resolves issues and implements updates to ensure optimal performance.
+- heading "Our Core Technologies" [level=2]
+- paragraph: SYFTET provides world-class development services applying the latest web, mobile, desktop, and enterprise technologies.
+- link "Ruby Ruby":
+  - /url: ruby-on-rails-development-company
+  - img "Ruby"
+  - text: Ruby
+- link "RoR RoR":
+  - /url: ruby-on-rails-development-company
+  - img "RoR"
+  - text: RoR
+- link "C# C#":
+  - /url: desktop-application-development-company
+  - img "C#"
+  - text: C#
+- link ".NET .NET":
+  - /url: .net-development
+  - img ".NET"
+  - text: .NET
+- link "Java Java":
+  - /url: java-application-development-services
+  - img "Java"
+  - text: Java
+- link "JavaScript JavaScript":
+  - /url: desktop-application-development-company
+  - img "JavaScript"
+  - text: JavaScript
+- link "ASP .NET ASP .NET":
+  - /url: .net-development
+  - img "ASP .NET"
+  - text: ASP .NET
+- link "NodeJS NodeJS":
+  - /url: software-development-services
+  - img "NodeJS"
+  - text: NodeJS
+- link "Angular Angular":
+  - /url: web-development-company
+  - img "Angular"
+  - text: Angular
+- link "React React":
+  - /url: mobile-app-development-company
+  - img "React"
+  - text: React
+- link "PHP PHP":
+  - /url: web-development-company
+  - img "PHP"
+  - text: PHP
+- link "Laravel Laravel":
+  - /url: web-development-company
+  - img "Laravel"
+  - text: Laravel
+- link "Android Android":
+  - /url: mobile-app-development-company
+  - img "Android"
+  - text: Android
+- link "Kotlin Kotlin":
+  - /url: mobile-app-development-company
+  - img "Kotlin"
+  - text: Kotlin
+- link "Bootstrap Bootstrap":
+  - /url: desktop-application-development-company
+  - img "Bootstrap"
+  - text: Bootstrap
+- link "Flutter Flutter":
+  - /url: desktop-application-development-company
+  - img "Flutter"
+  - text: Flutter
+- link "Dart Dart":
+  - /url: desktop-application-development-company
+  - img "Dart"
+  - text: Dart
+- link "React Native React Native":
+  - /url: desktop-application-development-company
+  - img "React Native"
+  - text: React Native
+- heading "Hey Wanna Start Something Great?" [level=2]
+- img "Imran"
+- heading "Hi, I'm Imran." [level=3]
+- paragraph: Got an idea? Let’s chat on WhatsApp or jump on a quick call.
+- link "Ask Questions":
+  - /url: https://wa.me/+8801797641669
+- button "Book a Call"
+- textbox "Your name"
+- textbox "Last name"
+- textbox "Company name"
+- textbox "Your email"
+- combobox:
+  - option "Service" [selected]
+  - option "Custom Software"
+  - option "Desktop Application"
+  - option "Mobile App"
+  - option "Gen AI"
+  - option "Web Development"
+  - option "Designing"
+  - option "Business Automation"
+- combobox:
+  - option "Budget" [selected]
+  - option "Consultation Free"
+  - option "$1K-$5K"
+  - option "$5K-$10K"
+  - option "$10K+"
+- textbox "Tell us more about idea!"
+- text: Submit
+- contentinfo:
+  - heading "Syftet Bangladesh" [level=4]
+  - paragraph: "4th Floor, House: 512, Road:07, Avenue: 03, Mirpur DOHS, Pallabi, Dhaka 1216, Bangladesh"
+  - heading "Syftet Australia" [level=4]
+  - paragraph: Suite 523, 368 Sussex Street Sydney, New South Wales 2000
+  - heading "Syftet Brazil" [level=4]
+  - paragraph: Rua do Carmo, 43 – Sala 702 Centro, Rio de Janeiro – RJ CEP 20011-020
+  - heading "Syftet UK" [level=4]
+  - paragraph: Level 39, One Canada Square, Canary Wharf London E14 5AB, United Kingdom
+  - link "YouTube":
+    - /url: https://www.youtube.com/@syftet2120/videos
+    - img "YouTube"
+  - link "Facebook":
+    - /url: https://www.facebook.com/syftetit
+    - img "Facebook"
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/syftet/
+    - img "LinkedIn"
+  - link "Life at Syftet":
+    - /url: /life-at-syftet
+  - link "Join us":
+    - /url: /career
+  - link "Contact us":
+    - /url: /contact-us
+  - paragraph: 2025 © Syftet Limited
+```

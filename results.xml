@@ -1,0 +1,108 @@
+<testsuites id="" name="" tests="9" failures="1" skipped="0" errors="0" time="23.490044">
+<testsuite name="homepage.spec.js" timestamp="2025-08-26T04:06:16.885Z" hostname="chromium" tests="9" failures="1" skipped="0" time="71.441" errors="0">
+<testcase name="URL and Title Verification" classname="homepage.spec.js" time="8.482">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-URL-and-Title-Verification-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;serviceLink&quot; element" classname="homepage.spec.js" time="10.122">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(11, 94, 215)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-b7cec-for-the-serviceLink-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;client&quot; element" classname="homepage.spec.js" time="9.164">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(11, 94, 215)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-d1a8b-over-for-the-client-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;Portfolio&quot; element" classname="homepage.spec.js" time="8.305">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(29, 106, 218)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-31274-r-for-the-Portfolio-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;howWeWork&quot; element" classname="homepage.spec.js" time="8.011">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(47, 118, 221)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-1860c-r-for-the-howWeWork-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;events&quot; element" classname="homepage.spec.js" time="7.209">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(47, 118, 221)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f7c04-over-for-the-events-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;careers&quot; element" classname="homepage.spec.js" time="7.556">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(74, 136, 225)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-ecf45-ver-for-the-careers-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation Hover Color Verification › should change color on hover for the &quot;aboutUs&quot; element" classname="homepage.spec.js" time="7.071">
+<system-out>
+<![CDATA[Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(11, 94, 215)
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-2ba17-ver-for-the-aboutUs-element-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Verify Logo is Visible " classname="homepage.spec.js" time="5.521">
+<failure message="homepage.spec.js:43:5 Verify Logo is Visible " type="FAILURE">
+<![CDATA[  [chromium] › homepage.spec.js:43:5 › Verify Logo is Visible  ─────────────────────────────────────
+
+    Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+
+    Locator: locator('img[alt=\'Syftet Logo\']')
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('img[alt=\'Syftet Logo\']')
+
+
+      45 |         
+      46 |     const logo = page.locator("img[alt='Syftet Logo']");
+    > 47 |     await expect(logo).toBeVisible();
+         |                        ^
+      48 |
+      49 |     });
+      50 |
+        at D:\Automation\SyftetLtdTest_Playwright\tests\homepage.spec.js:47:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\homepage-Verify-Logo-is-Visible--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Verify-Logo-is-Visible--chromium\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

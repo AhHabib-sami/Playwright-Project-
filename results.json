@@ -1,0 +1,569 @@
+{
+  "config": {
+    "configFile": "D:\\Automation\\SyftetLtdTest_Playwright\\playwright.config.js",
+    "rootDir": "D:/Automation/SyftetLtdTest_Playwright/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        null
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ],
+      [
+        "D:\\Automation\\SyftetLtdTest_Playwright\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "outputFolder": "allure-report"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/Automation/SyftetLtdTest_Playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/Automation/SyftetLtdTest_Playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/Automation/SyftetLtdTest_Playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/Automation/SyftetLtdTest_Playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/Automation/SyftetLtdTest_Playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/Automation/SyftetLtdTest_Playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.54.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "homepage.spec.js",
+      "file": "homepage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "URL and Title Verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8482,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-26T04:06:17.825Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-URL-and-Title-Verification-chromium\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "cf4ffee829137744e3cd-9ffcded378bd84d77156",
+          "file": "homepage.spec.js",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "Verify Logo is Visible ",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5521,
+                  "error": {
+                    "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m\n\nLocator: locator('img[alt=\\'Syftet Logo\\']')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('img[alt=\\'Syftet Logo\\']')\u001b[22m\n",
+                    "stack": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m\n\nLocator: locator('img[alt=\\'Syftet Logo\\']')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('img[alt=\\'Syftet Logo\\']')\u001b[22m\n\n    at D:\\Automation\\SyftetLtdTest_Playwright\\tests\\homepage.spec.js:47:24",
+                    "location": {
+                      "file": "D:\\Automation\\SyftetLtdTest_Playwright\\tests\\homepage.spec.js",
+                      "column": 24,
+                      "line": 47
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 45 |\u001b[39m         \n \u001b[90m 46 |\u001b[39m     \u001b[36mconst\u001b[39m logo \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"img[alt='Syftet Logo']\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(logo)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Automation\\SyftetLtdTest_Playwright\\tests\\homepage.spec.js",
+                        "column": 24,
+                        "line": 47
+                      },
+                      "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m\n\nLocator: locator('img[alt=\\'Syftet Logo\\']')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('img[alt=\\'Syftet Logo\\']')\u001b[22m\n\n\n\u001b[0m \u001b[90m 45 |\u001b[39m         \n \u001b[90m 46 |\u001b[39m     \u001b[36mconst\u001b[39m logo \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"img[alt='Syftet Logo']\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(logo)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\Automation\\SyftetLtdTest_Playwright\\tests\\homepage.spec.js:47:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-26T04:06:34.478Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Verify-Logo-is-Visible--chromium\\test-failed-1.png"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Automation\\SyftetLtdTest_Playwright\\tests\\homepage.spec.js",
+                    "column": 24,
+                    "line": 47
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "cf4ffee829137744e3cd-8d781a917b7c09001759",
+          "file": "homepage.spec.js",
+          "line": 43,
+          "column": 5
+        }
+      ],
+      "suites": [
+        {
+          "title": "Homepage Navigation Hover Color Verification",
+          "file": "homepage.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should change color on hover for the \"serviceLink\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 10122,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(11, 94, 215)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:17.723Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-b7cec-for-the-serviceLink-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-3c452381732e9f2002e5",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"client\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 9164,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(11, 94, 215)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:17.826Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-d1a8b-over-for-the-client-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-fb9015f3cffa7389b1ac",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"Portfolio\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 8305,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(29, 106, 218)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:17.875Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-31274-r-for-the-Portfolio-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-7b7d0a06c8da13776d2a",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"howWeWork\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 8011,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(47, 118, 221)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:26.805Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-1860c-r-for-the-howWeWork-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-d88d5f171df554d9c771",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"events\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7209,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(47, 118, 221)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:27.241Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-f7c04-over-for-the-events-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-7eadff543cc4c1adb4f9",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"careers\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7556,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(74, 136, 225)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:27.842Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-ecf45-ver-for-the-careers-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-7d3c7337fbb848034bc0",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "should change color on hover for the \"aboutUs\" element",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7071,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Original color for element: rgb(255, 255, 255)\n"
+                        },
+                        {
+                          "text": "Color after hover for element: rgb(11, 94, 215)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-26T04:06:28.711Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Automation\\SyftetLtdTest_Playwright\\test-results\\homepage-Homepage-Navigati-2ba17-ver-for-the-aboutUs-element-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf4ffee829137744e3cd-acff34c06a4694177ae5",
+              "file": "homepage.spec.js",
+              "line": 29,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-26T04:06:16.862Z",
+    "duration": 23490.044,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

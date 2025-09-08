@@ -1,0 +1,2 @@
+Original color for element: rgb(255, 255, 255)
+Color after hover for element: rgb(15, 97, 216)
